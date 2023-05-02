@@ -12,5 +12,5 @@
 
 
 ## 해결 방법
-+ **해당 URL을 HTTP Request로 출력**하면 값은 **정상적으로 출력**이 되지만, 각 Dto에 있는 것을 출력하면 **UnrecognizedPropertyException 예외**가 발생하기 때문에 **필드명이 일치하는지, 필드 데이터가 있는지 확인**을 해야한다.
-그래서 **`@JsonCreator, @JsonProperty`** 를 사용했고, 정상적으로 출력되는 것으로 확인되었다.
++ **해당 URL을 HTTP Request로 출력**하면 값은 **정상적으로 출력**이 되지만, 각 Dto에 있는 것을 출력하면 **UnrecognizedPropertyException 예외**가 발생하기 때문에 **필드명이 일치하는지, 필드에 데이터가 있는지 확인**을 해야한다.
+Lombok을 사용하지 않고 기본 생성자를 생성하여 해당하는 인자 값에**`@JsonCreator, @JsonProperty`** 를 사용했고, 정상적으로 출력되는 것으로 확인되었다.
